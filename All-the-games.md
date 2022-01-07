@@ -14,6 +14,7 @@ end
 end
 
 mouse.KeyDown:connect(onPress)
+-
 ----------------------------------------------------------------------------------------------------------------------------------------------
 https://web.roblox.com/games/6930318365/SCP-1128-D-kill-Granny 30 players (other players) nuke and f3x
 --nuke
